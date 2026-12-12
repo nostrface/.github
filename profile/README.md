@@ -55,6 +55,8 @@ nf-relay --port=7777 --data=./events.json --scrape-interval=15m
 ```
 
 - **Default public relay:** `wss://relay.nostrface.co`
+- **Tor v3 .onion mirror:** `http://pwxvz4nnlzm42wvm6lc6onqwgm3gvevlyt6v4zwqbikx7qyctmtln7id.onion`
+- **Tor v3 .onion relay:** `ws://pwxvz4nnlzm42wvm6lc6onqwgm3gvevlyt6v4zwqbikx7qyctmtln7id.onion/relay`
 - **Web app:** [https://nostrface.co](https://nostrface.co)
 - **Support infrastructure:** [https://pwa.cash/s/xbtoshi](https://pwa.cash/s/xbtoshi) (no account / no KYC)
 - **Updates:** [@xbtoshi on X](https://x.com/xbtoshi)
