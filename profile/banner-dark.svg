@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#39ff88" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="22%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#39ff88" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#07090b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="300" rx="10" fill="#07090b"/>
+  <rect width="1200" height="300" rx="10" fill="url(#grid)"/>
+  <rect width="1200" height="300" rx="10" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="9.5" stroke="#1c2a24"/>
+
+  <!-- Subtle right-flank swarm circuit -->
+  <g stroke="#39ff88" stroke-opacity="0.24" stroke-width="1.2">
+    <path d="M 880 82 L 960 82 L 1012 134 L 1140 134"/>
+    <path d="M 920 218 L 1004 218 L 1052 170 L 1152 170"/>
+    <path d="M 960 82 L 960 218" stroke-dasharray="3 5"/>
+    <path d="M 1012 134 L 1004 218" stroke-dasharray="3 5"/>
+  </g>
+  <g fill="#0d1114" stroke="#39ff88" stroke-opacity="0.6" stroke-width="1.2">
+    <rect x="954" y="76" width="12" height="12" rx="2"/>
+    <rect x="1006" y="128" width="12" height="12" rx="2"/>
+    <rect x="998" y="212" width="12" height="12" rx="2"/>
+    <rect x="1046" y="164" width="12" height="12" rx="2"/>
+  </g>
+  <g fill="#39ff88">
+    <rect x="957.5" y="79.5" width="5" height="5" rx="0.5"/>
+    <rect x="1009.5" y="131.5" width="5" height="5" rx="0.5"/>
+    <rect x="1049.5" y="167.5" width="5" height="5" rx="0.5"/>
+  </g>
+
+  <!-- Pixelated progress motif (bottom right) -->
+  <g transform="translate(886, 232)">
+    <text x="0" y="14" fill="#39ff88" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">[</text>
+    <rect x="13" y="2" width="8" height="14" fill="#39ff88"/>
+    <rect x="23" y="2" width="8" height="14" fill="#39ff88"/>
+    <rect x="33" y="2" width="8" height="14" fill="#39ff88"/>
+    <rect x="43" y="2" width="8" height="14" fill="#39ff88"/>
+    <rect x="53" y="2" width="8" height="14" fill="#39ff88"/>
+    <rect x="63" y="2" width="8" height="14" fill="#39ff88"/>
+    <rect x="73" y="2" width="8" height="14" fill="#39ff88"/>
+    <rect x="83" y="2" width="8" height="14" fill="#39ff88" fill-opacity="0.22"/>
+    <rect x="93" y="2" width="8" height="14" fill="#39ff88" fill-opacity="0.16"/>
+    <rect x="103" y="2" width="8" height="14" fill="#39ff88" fill-opacity="0.12"/>
+    <text x="115" y="14" fill="#39ff88" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">]  BEP-52 + NOSTR</text>
+  </g>
+
+  <!-- NostrFace Terminal Visor Logo -->
+  <g transform="translate(68, 86)">
+    <rect x="0" y="0" width="128" height="128" rx="22" fill="#39ff88"/>
+    <rect x="14" y="14" width="100" height="100" rx="12" fill="#07090b"/>
+    <rect x="32" y="42" width="18" height="18" rx="3" fill="#39ff88"/>
+    <rect x="78" y="42" width="18" height="18" rx="3" fill="#39ff88"/>
+    <rect x="42" y="80" width="44" height="11" rx="2.5" fill="#39ff88"/>
+  </g>
+
+  <!-- Wordmark + Tagline -->
+  <text x="234" y="138" fill="#e6ede8" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="56" font-weight="700" letter-spacing="-1.5">NostrFace</text>
+  <rect x="518" y="102" width="60" height="34" rx="5" fill="#0d1114" stroke="#2c4338"/>
+  <text x="530" y="125" fill="#39ff88" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="700">.co</text>
+
+  <text x="236" y="182" fill="#39ff88" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="23" font-weight="600">Uncensorable AI weights, verified by math.</text>
+  <text x="236" y="216" fill="#9db1a4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">NOSTR KIND:2003 · HYBRID BITTORRENT V1+V2 · HTTP WEBSEEDS · SHA-256</text>
+</svg>
