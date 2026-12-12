@@ -1,9 +1,9 @@
 <p align="center">
   <a href="https://nostrface.co">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./banner-light.svg" />
-      <img alt="NostrFace — Uncensorable AI weights, verified by math." src="./banner-dark.svg" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nostrface/.github/main/profile/banner-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nostrface/.github/main/profile/banner-light.svg" />
+      <img alt="NostrFace — Uncensorable AI weights, verified by math." src="https://raw.githubusercontent.com/nostrface/.github/main/profile/banner-dark.svg" width="100%" />
     </picture>
   </a>
 </p>
